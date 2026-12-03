@@ -61,6 +61,16 @@ $page = array(
                 </div>
             </div>
         </article>
+        <article class="card game-card">
+            <div class="thumb"><img src="<?php echo jg_e(jg_asset('/games/pressthebuttom/cover.svg')); ?>" alt="Press the Button to Win"></div>
+            <div>
+                <h2>Press the Button to Win</h2>
+                <p><?php echo jg_e(jg_text('Coming soon. An experimental 2D game powered by Jevaing.', 'Próximamente. Un videojuego experimental 2D desarrollado con Jevaing.')); ?></p>
+                <div class="actions">
+                    <a class="button primary" href="<?php echo jg_e(jg_path('/games/pressthebuttom/')); ?>"><?php echo jg_e(jg_text('Coming Soon', 'Próximamente')); ?></a>
+                </div>
+            </div>
+        </article>
         </div>
     </section>
 </main>
